@@ -1,0 +1,1031 @@
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+Impressao;3;4
+Leitura;4;3
+Gravacao em dispositivo interno;5;1
+Impressao;3;4
+Gravacao em dispositivo externo;8;2
+Leitura;4;3
+Impressao;3;4
+Gravacao em dispositivo interno;5;1
+Leitura;4;3
+Gravacao em dispositivo externo;8;2
+
